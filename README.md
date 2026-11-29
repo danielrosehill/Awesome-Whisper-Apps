@@ -206,7 +206,7 @@ Applications that work on Linux, macOS, and Windows:
 - **[OpenSuperWhisper](https://github.com/Starmel/OpenSuperWhisper)** ![GitHub stars](https://img.shields.io/github/stars/Starmel/OpenSuperWhisper?style=flat-square) - Open-source Mac app
 - **[WhisperKit](https://github.com/argmaxinc/WhisperKit)** ![GitHub stars](https://img.shields.io/github/stars/argmaxinc/WhisperKit?style=flat-square) - Native macOS implementation
 - **[Careless Whisper](https://carelesswhisper.app/)** - Lightweight transcription app
-- **[Off Grid AI Desktop](https://github.com/off-grid-ai/off-grid-ai-desktop)** ![GitHub stars](https://img.shields.io/github/stars/off-grid-ai/off-grid-ai-desktop?style=flat-square) - Open-source (AGPL-3.0) macOS app with on-device voice dictation powered by whisper.cpp that types transcribed speech into any app; part of a fully-local AI suite (LLM chat, image gen, RAG)
+- **[Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD)** ![GitHub stars](https://img.shields.io/github/stars/off-grid-ai/OGAD?style=flat-square) - Open-source (AGPL-3.0) macOS app with on-device voice dictation powered by whisper.cpp that types transcribed speech into any app; part of a fully-local AI suite (LLM chat, image gen, RAG)
 
 #### System Integration
 - **[ollama-voice-mac](https://github.com/apeatling/ollama-voice-mac)** ![GitHub stars](https://img.shields.io/github/stars/apeatling/ollama-voice-mac?style=flat-square) - Voice interface for Ollama
@@ -233,12 +233,14 @@ Applications that work on Linux, macOS, and Windows:
 - **[RTranslator](https://github.com/niedev/RTranslator)** ![GitHub stars](https://img.shields.io/github/stars/niedev/RTranslator?style=flat-square) - Real-time translation app
 - **[Dictate](https://github.com/DevEmperor/Dictate)** ![GitHub stars](https://img.shields.io/github/stars/DevEmperor/Dictate?style=flat-square) - Voice dictation app
 - **[whisper_android](https://github.com/vilassn/whisper_android)** ![GitHub stars](https://img.shields.io/github/stars/vilassn/whisper_android?style=flat-square) - Android integration
+- **[Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM)** ![GitHub stars](https://img.shields.io/github/stars/off-grid-ai/OGAM?style=flat-square) - Offline AI app with on-device Whisper speech-to-text (whisper.cpp) alongside local LLM chat, vision and image generation
 
 ---
 
 ### iOS
 
 - **[Whisperboard](https://github.com/Saik0s/Whisperboard)** ![GitHub stars](https://img.shields.io/github/stars/Saik0s/Whisperboard?style=flat-square) - iOS keyboard with Whisper integration
+- **[Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM)** ![GitHub stars](https://img.shields.io/github/stars/off-grid-ai/OGAM?style=flat-square) - Offline AI app with on-device Whisper speech-to-text (whisper.cpp) alongside local LLM chat, vision and image generation
 
 ---
 
