@@ -106,7 +106,7 @@ Choose based on your accuracy/speed requirements:
 - [WinWhisper](#winwhisper) - System-wide hotkey support
 - [Whisper Typing for Windows](#whisper-typing-for-windows) - Desktop voice typing
 - [Weesper Neon Flow](https://weesperneonflow.ai/en) - Local Whisper dictation at the cursor (commercial)
-- [KeyStow](https://github.com/hullashoo6/keystow) - Local English push-to-talk dictation with paste-at-cursor; MIT source, paid packaged app
+- [KeyStow](https://keystow.pages.dev/) - Local English push-to-talk dictation with paste-at-cursor; Windows and Mac, $5 once, offline after installation
 
 **Mobile:**
 - [whisperIME](#whisperime) (Android) - Input method editor
