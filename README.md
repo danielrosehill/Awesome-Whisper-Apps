@@ -213,6 +213,7 @@ Applications that work on Linux, macOS, and Windows:
 - **[WhisperKit](https://github.com/argmaxinc/WhisperKit)** ![GitHub stars](https://img.shields.io/github/stars/argmaxinc/WhisperKit?style=flat-square) - Native macOS implementation
 - **[Careless Whisper](https://carelesswhisper.app/)** - Lightweight transcription app
 - **[Weesper Neon Flow](https://weesperneonflow.ai/en)** - Dictation at the active cursor, with Whisper running locally. Offline once the model is installed. macOS 13+ and Windows 10/11. Commercial, with a 15-day trial and a limited free plan.
+- **[PureScribe](https://appsthere.com/apps/purescribe)** - Transcribes audio and video files on the device with whisper.cpp, with a transcript editor that follows playback and SRT, WebVTT, Markdown and JSON export. macOS, iPhone and iPad. Commercial, with a free tier (10 minutes per file) and a one-time purchase.
 
 #### System Integration
 - **[ollama-voice-mac](https://github.com/apeatling/ollama-voice-mac)** ![GitHub stars](https://img.shields.io/github/stars/apeatling/ollama-voice-mac?style=flat-square) - Voice interface for Ollama
