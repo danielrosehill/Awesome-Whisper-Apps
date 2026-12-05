@@ -45,6 +45,7 @@ Top projects by community engagement and activity:
 ### Model Variants & Performance
 | Project | Stars | Description |
 |---------|-------|-------------|
+| [on-device-asr-benchmark](https://github.com/founden-bot/on-device-asr-benchmark) | ![GitHub stars](https://img.shields.io/github/stars/founden-bot/on-device-asr-benchmark?style=flat-square) | CC BY 4.0 benchmark comparing Whisper large-v3-turbo, NVIDIA Parakeet v3, and Apple SpeechTranscriber across 25 languages (2,500 transcripts) |
 | [whisper.cpp](#whispercpp) | ![GitHub stars](https://img.shields.io/github/stars/ggerganov/whisper.cpp?style=flat-square) | High-performance C/C++ implementation |
 | [faster-whisper](#faster-whisper) | ![GitHub stars](https://img.shields.io/github/stars/SYSTRAN/faster-whisper?style=flat-square) | Faster implementation using CTranslate2 |
 | [WhisperX](#whisperx) | ![GitHub stars](https://img.shields.io/github/stars/m-bain/whisperX?style=flat-square) | Word-level timestamps + speaker diarization |
