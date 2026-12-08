@@ -242,7 +242,7 @@ Applications that work on Linux, macOS, and Windows:
 - **[WhisperInput](https://github.com/alex-vt/WhisperInput)** ![GitHub stars](https://img.shields.io/github/stars/alex-vt/WhisperInput?style=flat-square) - Input app
 - **[WhisperKitAndroid](https://github.com/argmaxinc/WhisperKitAndroid)** ![GitHub stars](https://img.shields.io/github/stars/argmaxinc/WhisperKitAndroid?style=flat-square) - WhisperKit for Android
 - **[RTranslator](https://github.com/niedev/RTranslator)** ![GitHub stars](https://img.shields.io/github/stars/niedev/RTranslator?style=flat-square) - Real-time translation app
-- **[Shema](https://shema.agmonp.com/en.html)** - Local-only voice memory & meeting summaries (Android speech capture -> home Wi-F - **[Shema](https://shema.agmonp.com/en.html)** - Local-only voice memory & meeting summaries (Android speech capture -> home Wi-Fi / Tailscale -> Windows PC Whisper + ivrit.ai transcription and local summaries, zero cloud). Commercial (14-day free trial, $29/yr).
+- **[Shema](https://shema.agmonp.com/en.html)** - Local-only voice memory & meeting summaries (Android speech capture -> home Wi-Fi / Tailscale -> Windows PC Whisper + ivrit.ai transcription and local summaries, zero cloud). Commercial (14-day free trial, $29/yr).
 - **[Dictate](https://github.com/DevEmperor/Dictate)** ![GitHub stars](https://img.shields.io/github/stars/DevEmperor/Dictate?style=flat-square) - Voice dictation app
 - **[whisper_android](https://github.com/vilassn/whisper_android)** ![GitHub stars](https://img.shields.io/github/stars/vilassn/whisper_android?style=flat-square) - Android integration
 
