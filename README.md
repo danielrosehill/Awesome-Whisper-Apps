@@ -142,6 +142,9 @@ Tools for transcribing meetings and generating notes:
 - **[meeting-minutes](https://github.com/Zackriya-Solutions/meeting-minutes)** ![GitHub stars](https://img.shields.io/github/stars/Zackriya-Solutions/meeting-minutes?style=flat-square) - Generate meeting minutes
 - **[ScribeWizard](https://github.com/Bklieger/ScribeWizard)** ![GitHub stars](https://img.shields.io/github/stars/Bklieger/ScribeWizard?style=flat-square) - AI-powered note-taking
 - **[Recordist](https://recordist.app/download?from=awapps)** - Record and transcribe calls with Whisper on your own devices, with notes linked to the exact words
+- **[Shema](https://shema.agmonp.com/en.html)** - Local-only voice memory & meeting summaries (Android speech capture -> home Wi-Fi / Tailscale -> Windows PC Whisper + ivrit.ai transcription and local summaries, zero cloud). Commercial (14-day free trial, $29/yr).
+- 
+
 
 ### Web Interfaces
 
@@ -227,6 +230,9 @@ Applications that work on Linux, macOS, and Windows:
 - **[Tania Dictée](https://github.com/elboKazQC/tania-dictee)** - Push-to-talk dictation (F6), pastes directly into the focused app. Runs Whisper offline, no cloud. Handles French-Quebec franglais. MIT.
 - **[Weesper Neon Flow](https://weesperneonflow.ai/en)** - Dictation at the active cursor, with Whisper running locally. Offline once the model is installed. macOS 13+ and Windows 10/11. Commercial, with a 15-day trial and a limited free plan.
 - **[Whisper Typing for Windows](https://whispertyping.com/download)** - Desktop voice typing
+- **[Shema](https://shema.agmonp.com/en.html)** - Local-only voice memory & meeting summaries (Android speech capture -> home Wi-Fi / Tailscale -> Windows PC Whisper + ivrit.ai transcription and local summaries, zero cloud). Commercial (14-day free trial, $29/yr).
+- 
+
 
 #### System Integration
 - **[WinWhisper](https://github.com/GewoonJaap/WinWhisper)** ![GitHub stars](https://img.shields.io/github/stars/GewoonJaap/WinWhisper?style=flat-square) - System-wide hotkey support
@@ -239,6 +245,8 @@ Applications that work on Linux, macOS, and Windows:
 - **[WhisperInput](https://github.com/alex-vt/WhisperInput)** ![GitHub stars](https://img.shields.io/github/stars/alex-vt/WhisperInput?style=flat-square) - Input app
 - **[WhisperKitAndroid](https://github.com/argmaxinc/WhisperKitAndroid)** ![GitHub stars](https://img.shields.io/github/stars/argmaxinc/WhisperKitAndroid?style=flat-square) - WhisperKit for Android
 - **[RTranslator](https://github.com/niedev/RTranslator)** ![GitHub stars](https://img.shields.io/github/stars/niedev/RTranslator?style=flat-square) - Real-time translation app
+- **[Shema](https://shema.agmonp.com/en.html)** - Local-only voice memory & meeting summaries (Android speech capture -> home Wi-Fi / Tailscale -> Windows PC Whisper + ivrit.ai transcription and local summaries, zero cloud). Commercial (14-day free trial, $29/yr).
+- 
 - **[Dictate](https://github.com/DevEmperor/Dictate)** ![GitHub stars](https://img.shields.io/github/stars/DevEmperor/Dictate?style=flat-square) - Voice dictation app
 - **[whisper_android](https://github.com/vilassn/whisper_android)** ![GitHub stars](https://img.shields.io/github/stars/vilassn/whisper_android?style=flat-square) - Android integration
 
