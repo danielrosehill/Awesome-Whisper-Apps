@@ -149,6 +149,11 @@ Tools for transcribing meetings and generating notes:
 - **[Whisper-WebUI](https://github.com/jhj0517/Whisper-WebUI)** ![GitHub stars](https://img.shields.io/github/stars/jhj0517/Whisper-WebUI?style=flat-square) - Web interface for transcription
 - **[NeuroSandboxWebUI](https://github.com/Dartvauder/NeuroSandboxWebUI)** ![GitHub stars](https://img.shields.io/github/stars/Dartvauder/NeuroSandboxWebUI?style=flat-square) - Comprehensive web UI for AI models
 
+
+**In-browser (no server):**
+
+- **[FreeCrow](https://freecrow.com/en/)** - Whisper transcription and subtitles running locally in the browser via transformers.js/WebAssembly; plus FFmpeg.wasm tools. Open source ([AGPL-3.0](https://github.com/freecrow-project/freecrow-tools)), no uploads, no account
+
 ---
 
 ## By Platform
