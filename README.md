@@ -174,6 +174,7 @@ Applications that work on Linux, macOS, and Windows:
 
 #### Desktop Applications
 - **[froshine](https://github.com/AdrianScott/froshine)** ![GitHub stars](https://img.shields.io/github/stars/AdrianScott/froshine?style=flat-square) - Linux desktop app
+- **[koe](https://github.com/shuhei0866/koe)** ![GitHub stars](https://img.shields.io/github/stars/shuhei0866/koe?style=flat-square) - Hold-to-talk voice typing for GNOME Wayland with optional LLM cleanup (whisper.cpp; Ollama, Claude or ChatGPT)
 - **[speak-to-ai](https://github.com/AshBuk/speak-to-ai)** ![GitHub stars](https://img.shields.io/github/stars/AshBuk/speak-to-ai?style=flat-square) - Voice interaction app
 - **[Whisper-Notepad-For-Linux](https://github.com/danielrosehill/Whisper-Notepad-For-Linux)** ![GitHub stars](https://img.shields.io/github/stars/danielrosehill/Whisper-Notepad-For-Linux?style=flat-square) - Notepad-style transcription
 - **[WhisperNow](https://github.com/shinglyu/WhisperNow)** ![GitHub stars](https://img.shields.io/github/stars/shinglyu/WhisperNow?style=flat-square) - Desktop application
