@@ -142,6 +142,7 @@ Tools for transcribing meetings and generating notes:
 - **[meeting-minutes](https://github.com/Zackriya-Solutions/meeting-minutes)** ![GitHub stars](https://img.shields.io/github/stars/Zackriya-Solutions/meeting-minutes?style=flat-square) - Generate meeting minutes
 - **[ScribeWizard](https://github.com/Bklieger/ScribeWizard)** ![GitHub stars](https://img.shields.io/github/stars/Bklieger/ScribeWizard?style=flat-square) - AI-powered note-taking
 - **[Recordist](https://recordist.app/download?from=awapps)** - Record and transcribe calls with Whisper on your own devices, with notes linked to the exact words
+- **[tapebox](https://github.com/comus3/tapebox)** ![GitHub stars](https://img.shields.io/github/stars/comus3/tapebox?style=flat-square) - Linux call recorder (PipeWire) with whisper.cpp transcription, speaker labels and an offline HTML share page
 
 ### Web Interfaces
 
