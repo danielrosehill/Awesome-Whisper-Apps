@@ -134,6 +134,7 @@ Generate subtitles and captions for videos:
 - **[whisper-subs](https://github.com/GhostNaN/whisper-subs)** ![GitHub stars](https://img.shields.io/github/stars/GhostNaN/whisper-subs?style=flat-square) - CLI for adding subtitles to videos
 - **[whisply](https://github.com/tsmdt/whisply)** ![GitHub stars](https://img.shields.io/github/stars/tsmdt/whisply?style=flat-square) - Automatic subtitle generation (Linux)
 - **[template-tiktok](https://github.com/remotion-dev/template-tiktok)** ![GitHub stars](https://img.shields.io/github/stars/remotion-dev/template-tiktok?style=flat-square) - TikTok-style captioning with Remotion
+- **[twitch-live-transcribe](https://github.com/carrier3rd/twitch-live-transcribe)** ![GitHub stars](https://img.shields.io/github/stars/carrier3rd/twitch-live-transcribe?style=flat-square) - Transcribes a Twitch stream while it is live (faster-whisper): growing text and SRT, catches up from the start
 
 ### Meeting & Productivity
 
