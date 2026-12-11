@@ -148,6 +148,7 @@ Tools for transcribing meetings and generating notes:
 **Self-Hosted:**
 - **[Whisper-WebUI](https://github.com/jhj0517/Whisper-WebUI)** ![GitHub stars](https://img.shields.io/github/stars/jhj0517/Whisper-WebUI?style=flat-square) - Web interface for transcription
 - **[NeuroSandboxWebUI](https://github.com/Dartvauder/NeuroSandboxWebUI)** ![GitHub stars](https://img.shields.io/github/stars/Dartvauder/NeuroSandboxWebUI?style=flat-square) - Comprehensive web UI for AI models
+- **[Whisper AI Web](https://whisper-ai.app/)** - Hosted browser-based Whisper speech-to-text, video transcription, and SRT subtitle generator.
 
 ---
 
