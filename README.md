@@ -101,6 +101,7 @@ Choose based on your accuracy/speed requirements:
 - [OpenSuperWhisper](#opensuperwhisper) - Open-source Mac app
 - [WhisperKit](#whisperkit) - Native macOS implementation
 - [Weesper Neon Flow](https://weesperneonflow.ai/en) - Local Whisper dictation at the cursor (commercial)
+- **[Dicta](https://actnow.dev/dicta)** - Native macOS voice transcription, meeting notes, and contextual rewriting running locally on Apple Silicon (one-time purchase, 15-day free trial).
 
 **Windows:**
 - [WinWhisper](#winwhisper) - System-wide hotkey support
