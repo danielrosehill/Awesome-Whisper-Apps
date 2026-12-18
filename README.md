@@ -121,6 +121,7 @@ Choose based on your accuracy/speed requirements:
 - [SpeechPulse](https://speechpulse.com/) - Cross-platform speech-to-text
 - [Blabby.ai](https://www.blabby.ai/) - Browser-based transcription
 - [Whipscribe](https://whipscribe.com) - Hosted Whisper API with URL ingestion (YouTube, podcasts), speaker diarization, word timestamps, multi-format export (txt/json/srt/vtt/docx), and an MCP server for Claude Desktop, Cursor, Windsurf
+- [PodWrangle Audio to Text](https://podwrangle.com/audio-to-text) - Free Whisper transcription that runs in the browser (transformers.js), nothing uploaded; exports TXT, SRT and VTT
 
 ### Subtitles & Captioning
 
