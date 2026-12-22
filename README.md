@@ -121,6 +121,7 @@ Choose based on your accuracy/speed requirements:
 - [SpeechPulse](https://speechpulse.com/) - Cross-platform speech-to-text
 - [Blabby.ai](https://www.blabby.ai/) - Browser-based transcription
 - [Whipscribe](https://whipscribe.com) - Hosted Whisper API with URL ingestion (YouTube, podcasts), speaker diarization, word timestamps, multi-format export (txt/json/srt/vtt/docx), and an MCP server for Claude Desktop, Cursor, Windsurf
+- [TidyTools Audio Transcription](https://apify.com/tidytools/audio-transcriber) - Hosted Whisper large-v3-turbo on Apify: batch transcription of audio/video URLs and podcast RSS feeds to timestamped text and SRT/VTT subtitles (paid, per audio minute)
 
 ### Subtitles & Captioning
 
