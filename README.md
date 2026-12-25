@@ -106,6 +106,7 @@ Choose based on your accuracy/speed requirements:
 - [WinWhisper](#winwhisper) - System-wide hotkey support
 - [Whisper Typing for Windows](#whisper-typing-for-windows) - Desktop voice typing
 - [Weesper Neon Flow](https://weesperneonflow.ai/en) - Local Whisper dictation at the cursor (commercial)
+- - [HearYou Voice](https://gethearyou.com) - Local dictation at the cursor for Windows 10 and 11, English and Hebrew (commercial)
 
 **Mobile:**
 - [whisperIME](#whisperime) (Android) - Input method editor
@@ -226,6 +227,7 @@ Applications that work on Linux, macOS, and Windows:
 - **[AI Transcription](https://apps.microsoft.com/detail/9p7f1j2svk3g)** - Microsoft Store app
 - **[Tania Dictée](https://github.com/elboKazQC/tania-dictee)** - Push-to-talk dictation (F6), pastes directly into the focused app. Runs Whisper offline, no cloud. Handles French-Quebec franglais. MIT.
 - **[Weesper Neon Flow](https://weesperneonflow.ai/en)** - Dictation at the active cursor, with Whisper running locally. Offline once the model is installed. macOS 13+ and Windows 10/11. Commercial, with a 15-day trial and a limited free plan.
+- - **[HearYou Voice](https://gethearyou.com)** - Dictation at the cursor in any app on Windows 10 and 11: hold or double-tap Ctrl+Win, speak, and release. Runs locally, so it works offline. English, Hebrew, and mixed Hebrew and English, with a personal dictionary. Commercial, with a free 14-day / 20,000-word trial.
 - **[Whisper Typing for Windows](https://whispertyping.com/download)** - Desktop voice typing
 
 #### System Integration
