@@ -142,6 +142,7 @@ Tools for transcribing meetings and generating notes:
 - **[meeting-minutes](https://github.com/Zackriya-Solutions/meeting-minutes)** ![GitHub stars](https://img.shields.io/github/stars/Zackriya-Solutions/meeting-minutes?style=flat-square) - Generate meeting minutes
 - **[ScribeWizard](https://github.com/Bklieger/ScribeWizard)** ![GitHub stars](https://img.shields.io/github/stars/Bklieger/ScribeWizard?style=flat-square) - AI-powered note-taking
 - **[Recordist](https://recordist.app/download?from=awapps)** - Record and transcribe calls with Whisper on your own devices, with notes linked to the exact words
+- **[Açaí](https://github.com/lucas-andrade-barbosa/acai)** ![GitHub stars](https://img.shields.io/github/stars/lucas-andrade-barbosa/acai?style=flat-square) - Transcribes meetings on your computer with whisper.cpp, without a bot in the call, and writes notes with the AI you connect
 
 ### Web Interfaces
 
