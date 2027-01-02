@@ -224,6 +224,7 @@ Applications that work on Linux, macOS, and Windows:
 
 #### Desktop Applications
 - **[AI Transcription](https://apps.microsoft.com/detail/9p7f1j2svk3g)** - Microsoft Store app
+- **[QuickDictate](https://quickdictate.lunarwerx.com/)** - Windows 10/11 x64 tray dictation app (hold or tap hotkey to type into any window). Supports offline local models (Whisper Large v3 Turbo, Cohere Transcribe, Parakeet TDT v3) or six bring-your-own-key cloud providers, plus a built-in stdio MCP server (`--mcp`). Free for personal and qualified non-profit use; commercial license US$19.99/yr or US$1.99/mo per installation.
 - **[Tania Dictée](https://github.com/elboKazQC/tania-dictee)** - Push-to-talk dictation (F6), pastes directly into the focused app. Runs Whisper offline, no cloud. Handles French-Quebec franglais. MIT.
 - **[Weesper Neon Flow](https://weesperneonflow.ai/en)** - Dictation at the active cursor, with Whisper running locally. Offline once the model is installed. macOS 13+ and Windows 10/11. Commercial, with a 15-day trial and a limited free plan.
 - **[Whisper Typing for Windows](https://whispertyping.com/download)** - Desktop voice typing
